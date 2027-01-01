@@ -2,15 +2,13 @@
 FedEx Logistics: Shipment Delivery and Cost Analysis
 Author: Revati Katkar
 
-
 EDA of FedEx Logistics case study data covering 10,324 shipment lines. Includes data cleaning, 15 visualisations, a presentation and an interactive dashboard on delivery delays, freight and insurance costs. Finds 88.5% of lines were on time and suggests ways to improve delivery and control costs. Built with Python, Pandas and Seaborn.
 
-Overview
 
+Overview
 Exploratory Data Analysis (EDA) of case study data with 10,324 shipment line items, mainly HIV medicines and test kits, delivered between 2006 and September 2015.
 
 Objective
-
 To find what affects on-time delivery and logistics cost, and suggest improvements.
 
 Work Done
@@ -36,6 +34,7 @@ Raise early alerts for shipments at risk
 Tools Used -->
 Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Jupyter Notebook
 
+
 Files -->
        File	                                    Description
 FedEx_EDA_Project.ipynb     	            Code, charts and insights
@@ -46,6 +45,9 @@ FedEx_Dashboard.html	                    Interactive dashboard (download and ope
 requirements.txt	                        Python libraries needed
 
 
+<img width="612" height="457" alt="image" src="https://github.com/user-attachments/assets/74af069d-d709-41e2-a6a6-77c73139d440" />
+
+
 How to Run
 1. Download or clone this repository.
 2. Open a terminal (or Anaconda Prompt) in the project folder.
@@ -53,7 +55,4 @@ How to Run
 4. Start Jupyter: jupyter notebook
 5. Open FedEx_EDA_Project.ipynb.
 6. Select Kernel → Restart & Run All.
-
-
-<img width="612" height="457" alt="image" src="https://github.com/user-attachments/assets/74af069d-d709-41e2-a6a6-77c73139d440" />
 
